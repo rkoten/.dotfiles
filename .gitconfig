@@ -34,6 +34,7 @@
     rb = rebase
     rba = rebase --abort
     rbc = rebase --continue
+    rbo = rebase --onto
     rs = reset
     rs-undo = reset --quiet HEAD@{1}
     s = status
