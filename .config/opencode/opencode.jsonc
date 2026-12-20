@@ -10,6 +10,14 @@
   "experimental": {
     "subagent_depth": 2,
   },
+  "mcp": {
+    "servers": {
+      "ovh-public-cloud": {
+        "type": "remote",
+        "url": "https://mcp.us.ovhcloud.com/mcp/v2_publicCloud",
+      },
+    },
+  },
   "permissions": [
     { "action": "shell", "resource": "git checkout *", "effect": "ask" },
     { "action": "shell", "resource": "git commit *", "effect": "ask" },
