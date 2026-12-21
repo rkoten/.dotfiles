@@ -3,6 +3,7 @@ if [[ $- == *i* ]]; then
 
     alias bdl='bd list'
     alias bdla='bd list --all'
+    alias bpa='bat --paging=always'
     alias bub='brew update && brew upgrade -y && brew cleanup'
     alias ls='lsd'
     alias lsa='ls -a'
